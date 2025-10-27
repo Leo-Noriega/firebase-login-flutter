@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"ios":{"default":{"projectId":"test-login-a13cc","appId":"1:1033046865239:ios:2ca5cce1871c4b1044ba12","uploadDebugSymbols":false,"fileOutput":"ios/Runner/GoogleService-Info.plist"}},"dart":{"lib/firebase_options.dart":{"projectId":"test-login-a13cc","configurations":{"ios":"1:1033046865239:ios:2ca5cce1871c4b1044ba12"}}}}}}
