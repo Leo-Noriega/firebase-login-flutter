@@ -2,6 +2,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 
 import 'auth_errors.dart';
+import 'register_page.dart';
 import 'validators.dart';
 
 class LoginPage extends StatefulWidget {
@@ -120,6 +121,18 @@ class _LoginPageState extends State<LoginPage> {
                   TextButton(
                     onPressed: _loading ? null : _resetPassword,
                     child: const Text('¿Olvidaste tu contraseña?'),
+                  ),
+                  TextButton(
+                    onPressed: _loading
+                        ? null
+                        : () {
+                            Navigator.of(context).push(
+                              MaterialPageRoute(
+                                builder: (_) => const RegisterPage(),
+                              ),
+                            );
+                          },
+                    child: const Text('¿No tienes cuenta? Regístrate'),
                   ),
                   const SizedBox(height: 8),
                   const _SmallPrint(),
